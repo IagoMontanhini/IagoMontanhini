@@ -1,34 +1,21 @@
-# Olá, meu nome é Iago Montanhini 👋
+# Olá, eu sou o Iago 👋
 
-### 🚀 Estudante de Sistemas de Informação 
-Estou atualmente estudando lógica da programação, desenvolvimento web e linguagem Python.
+Estudo Sistemas de Informação e trabalho com TI, desenvolvendo projetos próprios com Python e dados. Estou em processo de aprendizado em inteligência artificial, machine learning e deep learning.
 
----
+## O que estou estudando e construindo
 
-### 🛠️ No que estou trabalhando:
-* 🎓 Estudando **Sistemas Web**
-* 🐍 Praticando lógica de programação com **Python**
+- **Python e dados** — automação, lógica de programação e projetos de estudo
+- **Visão computacional** — detecção de objetos com YOLO e OpenCV
+- **Desenvolvimento web** — HTML, CSS, JavaScript e Bootstrap
+- **Backend e banco de dados** — próximos passos do roadmap
 
----
+## Projetos em destaque
 
-### 💻 Minhas Tecnologias:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff&style=for-the-badge)
+- [vision-ai-project](https://github.com/Monthaine/vision-ai-project) — detecção de objetos com YOLO e OpenCV (em desenvolvimento, primeiros passos)
+- [laboratorio-programacao-python](https://github.com/Monthaine/laboratorio-programacao-python) — exercícios e estudos de lógica em Python
+- [desenvolvimento-web-javascript](https://github.com/Monthaine/desenvolvimento-web-javascript) — exercícios de JavaScript: variáveis, condições e repetições
+- [estudos-desenvolvimento-web](https://github.com/Monthaine/estudos-desenvolvimento-web) — páginas e interfaces com HTML, CSS e Bootstrap
 
----
+## Antes da tecnologia
 
-### 📊 Minhas Estatísticas:
-
-<p align="left">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Monthaine&show_icons=true&theme=radical" height="170" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Monthaine&layout=compact&theme=radical" height="170" />
-</p>
-
----
-
-### 📫 Como me encontrar:
-* 💼 **LinkedIn:** [Iago Montanhini Gil](https://www.linkedin.com/in/iago-montanhini-gil-85841a148/)
-* 📸 **Instagram:** [@iagomontanhini](https://www.instagram.com/iagomontanhini)
+Formei-me bacharel em Química pela UTFPR, câmpus Pato Branco, e atuei com controle de qualidade e saneamento. Essa base é meu diferencial: entendo de processos, indústria e dados de verdade — e agora estou aprendendo a construir software e IA para eles.
