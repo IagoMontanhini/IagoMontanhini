@@ -11,10 +11,10 @@ Estudo Sistemas de Informação e trabalho com TI, desenvolvendo projetos própr
 
 ## Projetos em destaque
 
-- [vision-ai-project](https://github.com/Monthaine/vision-ai-project) — detecção de objetos com YOLO e OpenCV (em desenvolvimento, primeiros passos)
-- [laboratorio-programacao-python](https://github.com/Monthaine/laboratorio-programacao-python) — exercícios e estudos de lógica em Python
-- [desenvolvimento-web-javascript](https://github.com/Monthaine/desenvolvimento-web-javascript) — exercícios de JavaScript: variáveis, condições e repetições
-- [estudos-desenvolvimento-web](https://github.com/Monthaine/estudos-desenvolvimento-web) — páginas e interfaces com HTML, CSS e Bootstrap
+- [vision-ai-project](https://github.com/IagoMontanhini/vision-ai-project) — detecção de objetos com YOLO e OpenCV (em desenvolvimento, primeiros passos)
+- [laboratorio-programacao-python](https://github.com/IagoMontanhini/laboratorio-programacao-python) — exercícios e estudos de lógica em Python
+- [desenvolvimento-web-javascript](https://github.com/IagoMontanhini/desenvolvimento-web-javascript) — exercícios de JavaScript: variáveis, condições e repetições
+- [estudos-desenvolvimento-web](https://github.com/IagoMontanhini/estudos-desenvolvimento-web) — páginas e interfaces com HTML, CSS e Bootstrap
 
 ## Antes da tecnologia
 
